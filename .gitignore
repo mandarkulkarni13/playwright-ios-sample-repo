@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# BrowserStack credentials and local overrides
+browserstack.yml
+browserstack.local.yml
+
+# Certificates and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Playwright test artifacts
+playwright-report/
+test-results/
+blob-report/
+trace.zip
+**/trace.zip
+*.trace.zip
+**/screenshot.png
+
+# BrowserStack logs and runtime output
+log/
+*.log
+local.log
+sdk-debug-utility.log
+usage.log
+pw-channel.*.log
+sdk-cli.log
+
+# npm
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# CI and staging artifacts
+staging_package.tgz
+
+# OS files
+.DS_Store
+Thumbs.db
