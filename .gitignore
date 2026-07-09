@@ -9,7 +9,6 @@ secrets/
 credentials/
 
 # BrowserStack credentials and local overrides
-browserstack.yml
 browserstack.local.yml
 
 # Certificates and private keys
